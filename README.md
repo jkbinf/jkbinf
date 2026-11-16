@@ -1,9 +1,8 @@
 ## Hi there 👋
 
-I like programming, and hardware. I like both equally.
+I like programming.
 
 - Programmer
-- NixOS user (I got tired of Gentoo)
-- Selfhoster
+- Gentoo Linux (custom kernel, it look long)
 
-Owner and developer of exploded.lol, a profile/biolink website to keep all of your links in one place, with some customization features.
+I make something open source when I want to, even though I rather close sourcing my projects because they are usually only meant for production reasons and open sourcing them could lead to vulnerabilities being abused if they find ones that I didn't.
